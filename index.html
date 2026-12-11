@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tamilarasan M — AI & Data Science | Generative AI & Agentic AI Portfolio</title>
+  <meta name="description" content="Portfolio of Tamilarasan M, B.Tech Artificial Intelligence & Data Science student exploring Generative AI, Agentic AI, RAG and intelligent automation. Hackathon finalist and winner." />
+  <meta name="author" content="Tamilarasan M" />
+  <meta name="theme-color" content="#080808" />
+
+  <!-- Open Graph -->
+  <!-- EDIT: replace og:url and og:image with your deployed URLs (og:image should be a PNG/JPG, 1200x630, for best social previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tamilarasan M — Building Intelligent Systems" />
+  <meta property="og:description" content="B.Tech AI & Data Science student. Generative AI, Agentic AI, RAG, and hackathon-built solutions." />
+  <meta property="og:image" content="assets/images/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ ICON SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12m-6-5 6 6 6-6M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.5 9h3.8v11H4.5zM6.400 3.500a2.200 2.200 0 1 1 0 4.400 2.200 2.200 0 0 1 0-4.400zM10.500 9h3.600v1.500c.5-1 1.800-1.800 3.600-1.800 3.700 0 4.300 2.400 4.300 5.600V20h-3.800v-5.100c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V20h-3.800z" fill="currentColor"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4m-4 3h8M9 18h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5.500" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m8.500 10.500-3-7h4l2.500 5m3.500 2 3-7h-4L12 8.500M12 12.500l.9 1.800 2 .3-1.450 1.400.35 2-1.800-.95-1.800.95.35-2L9.100 14.600l2-.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-5 3 2-14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.200" fill="none" stroke="currentColor" stroke-width="1.700"/><circle cx="5" cy="6" r="1.700" fill="none" stroke="currentColor" stroke-width="1.700"/><circle cx="19" cy="6" r="1.700" fill="none" stroke="currentColor" stroke-width="1.700"/><circle cx="5" cy="18" r="1.700" fill="none" stroke="currentColor" stroke-width="1.700"/><circle cx="19" cy="18" r="1.700" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="m6.500 7 4 3.500M17.500 7l-4 3.500M6.500 17l4-3.500M17.500 17l-4-3.500" fill="none" stroke="currentColor" stroke-width="1.500"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="M5 6v12c0 1.700 3.100 3 7 3s7-1.300 7-3V6M5 12c0 1.700 3.100 3 7 3s7-1.300 7-3" fill="none" stroke="currentColor" stroke-width="1.700"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.500 6.500a4 4 0 0 0 5 5L21 13l-8 8-4-4 8-8zM3 21l4-4M9 3l3 3-3 3-3-3z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500M22 9v6" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="M7 9h10M7 12.500h5M15 17l-1 4 2.500-1.500L19 21l-1-4" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="m15.500 8.500-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14 5.300M4 12a8 8 0 0 1 14-5.300M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.700"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18" fill="none" stroke="currentColor" stroke-width="1.700"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav container" aria-label="Primary">
+    <a href="#home" class="brand" aria-label="Tamilarasan M — home"><span class="brand__mark">T</span><span class="brand__text">TAMILARASAN<em>M.</em></span></a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu"><span></span><span></span></button>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="#home" class="nav__link">Home</a></li>
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#experience" class="nav__link">Experience</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#achievements" class="nav__link">Achievements</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#education" class="nav__link">Education</a></li>
+      <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+    <canvas id="particles"></canvas>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <p class="hero__status"><span class="pulse" aria-hidden="true"></span> Exploring opportunities to learn &amp; build · Namakkal, Tamil Nadu, India</p>
+      <h1 class="hero__title" aria-label="Tamilarasan M">
+        <span class="hero__line"><span class="hero__word" data-split>TAMILARASAN</span></span>
+        <span class="hero__line"><span class="hero__word hero__word--outline" data-split>M.</span></span>
+      </h1>
+      <p class="hero__type"><span class="mono">&gt;</span> <span id="typewriter" aria-live="off">Generative AI</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="hero__tagline">Building Intelligent Systems. Turning Ideas Into Impact.</p>
+      <p class="hero__desc">B.Tech Artificial Intelligence &amp; Data Science student exploring Generative AI, Agentic AI, intelligent automation, and real-world AI applications.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary magnetic"><span>Explore My Work</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+        <!-- EDIT: place your resume at assets/resume/TAMIL_RESUME.pdf -->
+        <a href="assets/resume/TAMIL_RESUME.pdf" class="btn btn--ghost magnetic" download="Tamilarasan_M_Resume.pdf"><svg class="ico"><use href="#i-down"/></svg><span>Download Resume</span></a>
+        <a href="#contact" class="btn btn--text magnetic"><span>Let's Connect</span></a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <figure class="portrait" id="portrait">
+        <div class="portrait__frame">
+          <!-- EDIT: add your photo at assets/images/portrait.jpg (portrait, ~4:5 ratio). The monogram placeholder hides automatically once the photo loads. -->
+          <img src="assets/images/portrait.jpg" alt="Portrait of Tamilarasan M" width="560" height="700" fetchpriority="high"
+               onload="this.parentElement.classList.add('has-photo')" onerror="this.remove()" />
+          <div class="portrait__placeholder" aria-hidden="true">
+            <svg viewBox="0 0 200 250" fill="none"><circle cx="100" cy="92" r="38" stroke="currentColor" stroke-width="1.5" opacity=".55"/><path d="M28 238c4-52 36-80 72-80s68 28 72 80" stroke="currentColor" stroke-width="1.5" opacity=".55"/><path d="M20 20h22M20 20v22M180 20h-22M180 20v22M20 230h22M20 230v-22M180 230h-22M180 230v-22" stroke="#FF2638" stroke-width="2"/></svg>
+            <span>TM</span>
+          </div>
+          <div class="portrait__scan" aria-hidden="true"></div>
+        </div>
+        <figcaption class="portrait__tag glass"><span class="mono">AI &amp; DATA SCIENCE</span><strong>B.Tech · 2024–2028</strong></figcaption>
+        <div class="portrait__chip portrait__chip--a glass mono">LLMs · RAG</div>
+        <div class="portrait__chip portrait__chip--b glass mono">AI Agents</div>
+      </figure>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span class="scroll-hint__line"></span><span class="mono">SCROLL</span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">01 / About</span>
+      <h2 class="section__title">Beyond the <em>Code</em></h2>
+    </header>
+
+    <div class="about__grid">
+      <div class="about__text reveal">
+        <p class="lead">I'm a B.Tech student in Artificial Intelligence and Data Science at Kongunadu College of Engineering and Technology, focused on turning AI concepts into applications that actually work.</p>
+        <p>My interest lies in building AI-powered applications. Over the past year I've explored Generative AI and Agentic AI hands-on, working with LLMs, Retrieval-Augmented Generation and prompt engineering, first through projects and then through an internship at Digi DARA Technologies.</p>
+        <p>I enjoy hackathons because they put ideas under pressure. Working in teams on problems like disaster response, patient monitoring and cybersecurity has taught me to scope quickly, collaborate, and ship something that demonstrates a real idea.</p>
+        <blockquote class="about__quote">
+          <svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg>
+          <p>I believe technology becomes meaningful when ideas are transformed into solutions that address real problems.</p>
+        </blockquote>
+      </div>
+
+      <aside class="profile-card glass gradient-border reveal" aria-label="Profile information">
+        <div class="profile-card__top mono"><span class="dot"></span> PROFILE.JSON</div>
+        <dl class="profile-card__list">
+          <div><dt>Name</dt><dd>Tamilarasan M</dd></div>
+          <div><dt>Studying</dt><dd>B.Tech, AI &amp; Data Science</dd></div>
+          <div><dt>College</dt><dd>Kongunadu College of Engineering and Technology</dd></div>
+          <div><dt>Batch</dt><dd>2024 – 2028</dd></div>
+          <div><dt>Focus</dt><dd>Generative AI · Agentic AI · RAG</dd></div>
+          <div><dt>Location</dt><dd>Namakkal, Tamil Nadu, India</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACT ============ -->
+<section class="section impact" id="impact" aria-label="Highlights">
+  <div class="container">
+    <ul class="impact__grid">
+      <li class="stat reveal"><span class="stat__value"><span class="count" data-count="4">0</span></span><span class="stat__label">Hackathon entries</span><span class="stat__note mono">3 finalist · 1 winner</span></li>
+      <li class="stat reveal"><span class="stat__value"><span class="count" data-count="4">0</span></span><span class="stat__label">Featured projects</span><span class="stat__note mono">GenAI · Agentic · Security</span></li>
+      <li class="stat reveal"><span class="stat__value"><span class="count" data-count="1">0</span></span><span class="stat__label">AI internship</span><span class="stat__note mono">Digi DARA Technologies</span></li>
+      <li class="stat reveal"><span class="stat__value stat__value--sm">2024–2028</span><span class="stat__label">B.Tech AI &amp; Data Science</span><span class="stat__note mono">Currently pursuing</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section experience" id="experience">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">02 / Experience</span>
+      <h2 class="section__title">Professional <em>Experience</em></h2>
+    </header>
+
+    <div class="timeline-single">
+      <div class="timeline-single__rail" aria-hidden="true"><span></span></div>
+      <article class="exp-card glass gradient-border reveal">
+        <div class="exp-card__head">
+          <span class="exp-card__icon"><svg class="ico"><use href="#i-briefcase"/></svg></span>
+          <div>
+            <h3>Generative AI &amp; Agentic AI Intern</h3>
+            <p class="exp-card__org">Digi DARA Technologies Pvt. Ltd.</p>
+          </div>
+          <span class="exp-card__period mono">2025 – 2026</span>
+        </div>
+        <ul class="exp-card__list">
+          <li>Contributed to the development of AI-powered applications and intelligent agents using Generative AI technologies.</li>
+          <li>Built and implemented solutions using LLMs, RAG, and Prompt Engineering for real-world use cases.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>LLMs</li><li>RAG</li><li>Prompt Engineering</li><li>AI Agents</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">03 / Projects</span>
+      <h2 class="section__title">Things I've <em>Built</em></h2>
+      <p class="section__sub">Four projects across Generative AI, Agentic AI and cybersecurity. Open any card for the problem, solution and architecture.</p>
+    </header>
+
+    <div class="project-list">
+
+      <!-- PROJECT 01 -->
+      <article class="project glass reveal" data-project="alumni">
+        <div class="project__art" aria-hidden="true">
+          <svg viewBox="0 0 400 260" class="art">
+            <g class="art__lines" stroke="currentColor" stroke-width="1.2" opacity=".5"><path d="M200 130 90 60M200 130 90 200M200 130 310 60M200 130 310 200M200 130 200 40M200 130 200 225"/></g>
+            <circle cx="200" cy="130" r="34" class="art__core"/><text x="200" y="135" text-anchor="middle" class="art__txt">AGENT</text>
+            <g class="art__node"><circle cx="90" cy="60" r="16"/><circle cx="90" cy="200" r="16"/><circle cx="310" cy="60" r="16"/><circle cx="310" cy="200" r="16"/><circle cx="200" cy="40" r="12"/><circle cx="200" cy="225" r="12"/></g>
+            <text x="90" y="92" text-anchor="middle" class="art__lbl">Students</text><text x="310" y="92" text-anchor="middle" class="art__lbl">Alumni</text>
+            <text x="90" y="232" text-anchor="middle" class="art__lbl">Mentorship</text><text x="310" y="232" text-anchor="middle" class="art__lbl">Careers</text>
+          </svg>
+          <span class="project__ghost mono">01</span>
+        </div>
+        <div class="project__body">
+          <p class="project__meta mono"><span>PROJECT 01</span> · AI / Generative AI / RAG</p>
+          <h3 class="project__name">Alumni Connect Agent</h3>
+          <p class="project__desc">An AI-powered networking and guidance platform that connects students with alumni through an intelligent chat agent for mentorship, career guidance, and networking.</p>
+          <ul class="tags"><li>Python</li><li>LLMs</li><li>AI Agents</li><li>RAG</li><li>ChromaDB</li><li>FastAPI</li><li>React</li><li>Git</li><li>GitHub</li></ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" data-open="alumni"><span>View Details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+            <!-- EDIT: add real links, e.g. <a class="btn btn--ghost btn--sm" href="https://github.com/TAMKING01/REPO" target="_blank" rel="noopener">GitHub</a> -->
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 02 -->
+      <article class="project project--flip glass reveal" data-project="autocore">
+        <div class="project__art" aria-hidden="true">
+          <svg viewBox="0 0 400 260" class="art">
+            <g class="art__box"><rect x="20" y="95" width="100" height="60" rx="10"/><rect x="150" y="95" width="100" height="60" rx="10"/><rect x="280" y="95" width="100" height="60" rx="10"/></g>
+            <text x="70" y="130" text-anchor="middle" class="art__lbl2">Planner</text><text x="200" y="130" text-anchor="middle" class="art__lbl2">Executor</text><text x="330" y="130" text-anchor="middle" class="art__lbl2">Evaluator</text>
+            <g stroke="currentColor" stroke-width="1.6" fill="none"><path d="M120 125h30M250 125h30"/><path d="M330 155v45H70v-45" stroke-dasharray="5 5" class="art__loop"/></g>
+            <text x="200" y="222" text-anchor="middle" class="art__lbl">self-correction loop</text>
+            <text x="200" y="62" text-anchor="middle" class="art__txt">GOAL</text><path d="M200 70v20" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+          <span class="project__ghost mono">02</span>
+        </div>
+        <div class="project__body">
+          <p class="project__meta mono"><span>PROJECT 02</span> · Agentic AI / Automation</p>
+          <h3 class="project__name">AutoCore</h3>
+          <p class="project__sub mono">Autonomous Intelligent Automation Engine</p>
+          <p class="project__desc">A goal-driven autonomous AI system that plans, executes, evaluates, and refines tasks using LLM-based multi-agent orchestration.</p>
+          <ul class="tags"><li>Python</li><li>Streamlit</li><li>FastAPI</li><li>Groq / Gemini APIs</li><li>Prompt Engineering</li></ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" data-open="autocore"><span>View Details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 03 -->
+      <article class="project glass reveal" data-project="crime">
+        <div class="project__art" aria-hidden="true">
+          <svg viewBox="0 0 400 260" class="art">
+            <path d="M200 30 290 62v68c0 52-38 82-90 100-52-18-90-48-90-100V62z" class="art__shield"/>
+            <g stroke="currentColor" stroke-width="1.4" opacity=".6"><path d="M150 100h100M150 125h70M150 150h90"/></g>
+            <circle cx="238" cy="150" r="22" class="art__lens"/><path d="m254 166 22 22" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <rect x="60" y="205" width="80" height="22" rx="6" class="art__box2"/><text x="100" y="220" text-anchor="middle" class="art__lbl">URL</text>
+            <rect x="260" y="205" width="80" height="22" rx="6" class="art__box2"/><text x="300" y="220" text-anchor="middle" class="art__lbl">OCR</text>
+          </svg>
+          <span class="project__ghost mono">03</span>
+        </div>
+        <div class="project__body">
+          <p class="project__meta mono"><span>PROJECT 03</span> · AI / Cybersecurity / Computer Vision</p>
+          <h3 class="project__name">AI Digital Crime Investigator</h3>
+          <p class="project__desc">An intelligent cyber threat analysis platform designed to analyze phishing URLs, fake screenshots, and AI-generated images submitted as evidence.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>LLMs</li><li>OCR</li><li>Computer Vision</li><li>VirusTotal API</li><li>Git</li><li>GitHub</li></ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" data-open="crime"><span>View Details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 04 -->
+      <article class="project project--flip glass reveal" data-project="pdf">
+        <div class="project__art" aria-hidden="true">
+          <svg viewBox="0 0 400 260" class="art">
+            <path d="M110 35h120l40 40v150H110z" class="art__doc"/><path d="M230 35v40h40" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <g stroke="currentColor" stroke-width="1.6" opacity=".55"><path d="M135 105h110M135 128h110M135 151h80M135 174h100"/></g>
+            <rect x="130" y="120" width="120" height="16" rx="4" class="art__hl"/>
+            <rect x="255" y="170" width="120" height="34" rx="17" class="art__box2"/><text x="315" y="191" text-anchor="middle" class="art__lbl">Ask a question</text>
+          </svg>
+          <span class="project__ghost mono">04</span>
+        </div>
+        <div class="project__body">
+          <p class="project__meta mono"><span>PROJECT 04</span> · Generative AI / RAG</p>
+          <h3 class="project__name">AI PDF Assistant</h3>
+          <p class="project__desc">An AI-powered document assistant that allows users to upload PDF documents and retrieve answers using natural-language queries.</p>
+          <ul class="tags"><li>Python</li><li>Streamlit</li><li>LangChain</li><li>ChromaDB</li><li>Ollama</li><li>TinyLlama</li><li>Sentence Transformers</li><li>RAG</li><li>Git</li><li>GitHub</li></ul>
+          <div class="project__actions">
+            <button class="btn btn--primary btn--sm" data-open="pdf"><span>View Details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section achievements" id="achievements">
+  <div class="achievements__bg" aria-hidden="true"></div>
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">04 / Achievements</span>
+      <h2 class="section__title">Competing. Building. <em>Achieving.</em></h2>
+      <p class="section__sub">Four hackathons across hardware, healthcare, disaster response and cybersecurity.</p>
+    </header>
+
+    <!-- Featured: SIH + IISF -->
+    <div class="award-feature">
+      <article class="award award--big glass gradient-border reveal" id="award-sih">
+        <span class="award__ghost" aria-hidden="true">SIH</span>
+        <div class="award__top">
+          <span class="award__badge"><svg class="ico"><use href="#i-medal"/></svg> Finalist</span>
+          <span class="award__year mono">2025</span>
+        </div>
+        <p class="award__event mono">SMART INDIA HACKATHON 2025 · HARDWARE EDITION</p>
+        <h3>Buried Victim Detection System Using Geophone for Real-Time Disaster Response</h3>
+        <p class="award__rec">SIH 2025 Finalist — Hardware Edition</p>
+        <button class="award__toggle" aria-expanded="false" aria-controls="award-sih-more"><span>Project details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+        <div class="award__more" id="award-sih-more" hidden>
+          <p>A hardware-oriented disaster-response concept that uses a geophone to help detect buried victims in real time.</p>
+          <ul class="tags"><li>Geophone</li><li>Real-time detection</li><li>Disaster response</li><li>Hardware</li></ul>
+        </div>
+      </article>
+
+      <article class="award award--big glass gradient-border reveal" id="award-iisf">
+        <span class="award__ghost" aria-hidden="true">IISF</span>
+        <div class="award__top">
+          <span class="award__badge"><svg class="ico"><use href="#i-medal"/></svg> Finalist</span>
+          <span class="award__year mono">2024</span>
+        </div>
+        <p class="award__event mono">IISF HACKATHON · IIT GUWAHATI</p>
+        <h3>Underwater 3D LiDAR / Sonar Tracking System</h3>
+        <p class="award__rec">IISF Hackathon Finalist</p>
+        <button class="award__toggle" aria-expanded="false" aria-controls="award-iisf-more"><span>Project details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+        <div class="award__more" id="award-iisf-more" hidden>
+          <p>An underwater tracking system concept built around 3D LiDAR and sonar sensing.</p>
+          <ul class="tags"><li>LiDAR</li><li>Sonar</li><li>3D tracking</li><li>Underwater</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <!-- Chronological timeline -->
+    <h3 class="subhead mono reveal">// CHRONOLOGICAL TIMELINE</h3>
+    <ol class="a-timeline">
+      <li class="a-item reveal">
+        <span class="a-item__dot" aria-hidden="true"></span>
+        <div class="a-item__card glass">
+          <div class="a-item__row"><span class="a-item__year mono">2024</span><span class="pill">Finalist</span></div>
+          <h4>IISF Hackathon</h4>
+          <p class="a-item__proj">Underwater 3D LiDAR/Sonar Tracking System</p>
+          <p class="a-item__assoc mono">IIT Guwahati</p>
+        </div>
+      </li>
+      <li class="a-item reveal">
+        <span class="a-item__dot" aria-hidden="true"></span>
+        <div class="a-item__card glass">
+          <div class="a-item__row"><span class="a-item__year mono">2024</span><span class="pill">Finalist</span></div>
+          <h4>VIT Bhopal Health Hackathon</h4>
+          <p class="a-item__proj">Paralyzed Patient Monitoring &amp; Support System</p>
+          <button class="award__toggle award__toggle--sm" aria-expanded="false" aria-controls="award-vit-more"><span>Details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+          <div class="award__more" id="award-vit-more" hidden>
+            <p>A health-focused solution for monitoring and supporting paralyzed patients.</p>
+            <ul class="tags"><li>Healthcare</li><li>Patient monitoring</li><li>Assistive support</li></ul>
+          </div>
+        </div>
+      </li>
+      <li class="a-item reveal">
+        <span class="a-item__dot" aria-hidden="true"></span>
+        <div class="a-item__card glass">
+          <div class="a-item__row"><span class="a-item__year mono">2025</span><span class="pill">Finalist</span></div>
+          <h4>Smart India Hackathon</h4>
+          <p class="a-item__proj">Buried Victim Detection System Using Geophone for Real-Time Disaster Response</p>
+          <p class="a-item__assoc mono">SIH 2025 · Hardware Edition</p>
+        </div>
+      </li>
+      <li class="a-item a-item--win reveal">
+        <span class="a-item__dot" aria-hidden="true"></span>
+        <div class="a-item__card glass gradient-border">
+          <div class="a-item__row"><span class="a-item__year mono">&nbsp;</span><span class="pill pill--win"><svg class="ico"><use href="#i-trophy"/></svg> Winner</span></div>
+          <h4>Multiverse Hackathon</h4>
+          <p class="a-item__proj">AI-enabled cybersecurity application and portal for defense systems</p>
+          <button class="award__toggle award__toggle--sm" aria-expanded="false" aria-controls="award-mv-more"><span>Details</span><svg class="ico"><use href="#i-plus"/></svg></button>
+          <div class="award__more" id="award-mv-more" hidden>
+            <p>An AI-enabled cybersecurity application with an accompanying portal, designed for defense systems.</p>
+            <ul class="tags"><li>AI</li><li>Cybersecurity</li><li>Defense systems</li><li>Web portal</li></ul>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills" id="skills">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">05 / Skills</span>
+      <h2 class="section__title">My Technical <em>Arsenal</em></h2>
+    </header>
+
+    <div class="skills__grid">
+      <article class="skill-card glass reveal">
+        <header><span class="skill-card__ico"><svg class="ico"><use href="#i-code"/></svg></span><h3>Programming</h3></header>
+        <ul class="chips"><li>Python</li><li>Java <small>Basics</small></li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      </article>
+      <article class="skill-card glass reveal">
+        <header><span class="skill-card__ico"><svg class="ico"><use href="#i-brain"/></svg></span><h3>AI / Machine Learning</h3></header>
+        <ul class="chips"><li>Machine Learning</li><li>Generative AI</li><li>AI Agents</li><li>TensorFlow <small>Basics</small></li><li>PyTorch <small>Basics</small></li><li>Scikit-learn</li></ul>
+      </article>
+      <article class="skill-card glass reveal">
+        <header><span class="skill-card__ico"><svg class="ico"><use href="#i-spark"/></svg></span><h3>Generative AI</h3></header>
+        <ul class="chips"><li>LLMs</li><li>Retrieval-Augmented Generation</li><li>Prompt Engineering</li><li>API Integration</li><li>Workflow Automation</li></ul>
+      </article>
+      <article class="skill-card glass reveal">
+        <header><span class="skill-card__ico"><svg class="ico"><use href="#i-db"/></svg></span><h3>Database</h3></header>
+        <ul class="chips"><li>MySQL</li><li>SQLite</li></ul>
+      </article>
+      <article class="skill-card glass reveal s-wide">
+        <header><span class="skill-card__ico"><svg class="ico"><use href="#i-tools"/></svg></span><h3>Development Tools</h3></header>
+        <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter Notebook</li><li>Windows</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section education" id="education">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">06 / Education</span>
+      <h2 class="section__title">Academic <em>Journey</em></h2>
+    </header>
+
+    <div class="edu">
+      <div class="edu__visual reveal" aria-hidden="true">
+        <svg viewBox="0 0 240 200" fill="none">
+          <circle cx="120" cy="100" r="86" stroke="#FF2638" stroke-opacity=".25"/><circle cx="120" cy="100" r="62" stroke="#FF2638" stroke-opacity=".18" stroke-dasharray="3 6"/>
+          <path d="m30 84 90-44 90 44-90 44z" fill="#FF2638" fill-opacity=".14" stroke="#FF2638" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M64 106v36c0 12 25 24 56 24s56-12 56-24v-36" stroke="#FF2638" stroke-width="2" stroke-linecap="round"/>
+          <path d="M210 84v44" stroke="#F5F5F5" stroke-width="2" stroke-linecap="round"/><circle cx="210" cy="132" r="5" fill="#FF2638"/>
+        </svg>
+      </div>
+      <div class="edu__timeline">
+        <article class="edu__card glass gradient-border reveal">
+          <span class="edu__year mono">2024 — 2028</span>
+          <h3>Kongunadu College of Engineering and Technology</h3>
+          <p class="edu__deg">Bachelor of Technology (B.Tech)</p>
+          <p class="edu__dept">Department of Artificial Intelligence and Data Science</p>
+          <span class="pill">Currently pursuing</span>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="section certs" id="certifications">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">07 / Learning</span>
+      <h2 class="section__title">Certifications &amp; <em>Learning</em></h2>
+    </header>
+
+    <div class="certs__grid">
+      <article class="cert glass reveal">
+        <div class="cert__img" role="img" aria-label="Certificate image placeholder for AI Fluency for Students">
+          <!-- EDIT: replace with <img src="assets/certificates/ai-fluency.jpg" alt="AI Fluency for Students certificate" loading="lazy"> -->
+          <svg class="ico"><use href="#i-cert"/></svg><span class="mono">CERTIFICATE PREVIEW</span>
+        </div>
+        <h3>AI Fluency for Students</h3>
+        <p class="cert__org">Anthropic</p>
+        <!-- EDIT: add <a class="link-arrow" href="CERT_URL" target="_blank" rel="noopener">View Certificate →</a> when you have the URL -->
+      </article>
+      <article class="cert glass reveal">
+        <div class="cert__img" role="img" aria-label="Certificate image placeholder for Agentic AI and Generative AI">
+          <svg class="ico"><use href="#i-cert"/></svg><span class="mono">CERTIFICATE PREVIEW</span>
+        </div>
+        <h3>Agentic AI and Generative AI</h3>
+        <p class="cert__org">Digi DARA Technologies Pvt. Ltd.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="section approach" id="approach">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">08 / Approach</span>
+      <h2 class="section__title">How I Approach <em>Problems</em></h2>
+    </header>
+    <div class="approach__grid">
+      <article class="step glass reveal"><span class="step__n mono">01</span><svg class="ico step__ico"><use href="#i-compass"/></svg><h3>Explore</h3><p>Understanding a problem, identifying the requirements, and exploring possible approaches.</p></article>
+      <article class="step glass reveal"><span class="step__n mono">02</span><svg class="ico step__ico"><use href="#i-code"/></svg><h3>Build</h3><p>Turning concepts into functional applications using programming, AI systems, and modern development tools.</p></article>
+      <article class="step glass reveal"><span class="step__n mono">03</span><svg class="ico step__ico"><use href="#i-refresh"/></svg><h3>Improve</h3><p>Testing, refining, and improving solutions through feedback and iteration.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="contact__glow" aria-hidden="true"></div>
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__num mono">09 / Contact</span>
+      <h2 class="section__title contact__title">Have an Idea? <em>Let's Build Something.</em></h2>
+      <p class="section__sub">Open to meaningful collaborations, technology discussions, project opportunities, and learning experiences.</p>
+    </header>
+
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <ul class="contact__list">
+          <li><svg class="ico"><use href="#i-pin"/></svg><div><span class="mono">NAME · LOCATION</span><p>Tamilarasan M — Namakkal, Tamil Nadu, India</p></div></li>
+          <li><svg class="ico"><use href="#i-mail"/></svg><div><span class="mono">EMAIL</span><a href="mailto:tamilfocus01@gmail.com">tamilfocus01@gmail.com</a></div></li>
+          <li><svg class="ico"><use href="#i-phone"/></svg><div><span class="mono">PHONE</span><a href="tel:+918667608998">+91 8667608998</a></div></li>
+        </ul>
+        <div class="contact__btns">
+          <a class="btn btn--primary magnetic" href="mailto:tamilfocus01@gmail.com"><svg class="ico"><use href="#i-mail"/></svg><span>Email Me</span></a>
+          <a class="btn btn--ghost magnetic" href="https://www.linkedin.com/in/tamilarasan-m-3608b4308/" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+          <a class="btn btn--ghost magnetic" href="https://github.com/TAMKING01" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#i-github"/></svg><span>GitHub</span></a>
+        </div>
+      </div>
+
+      <form class="form glass gradient-border reveal" id="contactForm" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" /><span class="field__err" id="e-name" role="alert"></span></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required /><span class="field__err" id="e-email" role="alert"></span></div>
+        <div class="field"><label for="f-subject">Subject</label><input id="f-subject" name="subject" type="text" required minlength="3" /><span class="field__err" id="e-subject" role="alert"></span></div>
+        <div class="field"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required minlength="10"></textarea><span class="field__err" id="e-message" role="alert"></span></div>
+        <button class="btn btn--primary" type="submit"><span>Send Message</span><svg class="ico"><use href="#i-arrow"/></svg></button>
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form__note mono">Opens your email app with the message pre-filled.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#home" class="brand"><span class="brand__mark">T</span><span class="brand__text">TAMILARASAN<em>M.</em></span></a>
+      <p class="mono">AI &amp; Data Science</p>
+      <p class="footer__tag">Designed with curiosity. Built with technology.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="footer__social">
+      <a href="https://www.linkedin.com/in/tamilarasan-m-3608b4308/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ico"><use href="#i-linkedin"/></svg></a>
+      <a href="https://github.com/TAMKING01" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ico"><use href="#i-github"/></svg></a>
+      <a href="mailto:tamilfocus01@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
+    </div>
+  </div>
+  <div class="container footer__bar"><p>© <span id="year">2026</span> Tamilarasan M All rights reserved.</p></div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg class="ico"><use href="#i-up"/></svg></button>
+
+<!-- ============ PROJECT MODAL ============ -->
+<dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+  <div class="modal__panel glass">
+    <button class="modal__close" id="modalClose" aria-label="Close project details"><svg class="ico"><use href="#i-close"/></svg></button>
+    <p class="modal__meta mono" id="modalMeta"></p>
+    <h3 class="modal__title" id="modalTitle"></h3>
+    <div class="modal__grid">
+      <section><h4 class="mono">Problem</h4><p id="modalProblem"></p></section>
+      <section><h4 class="mono">Solution</h4><p id="modalSolution"></p></section>
+    </div>
+    <section><h4 class="mono">Key features</h4><ul class="modal__list" id="modalFeatures"></ul></section>
+    <section><h4 class="mono">Implementation</h4><p id="modalImpl"></p></section>
+    <section><h4 class="mono">Architecture</h4><ol class="arch" id="modalArch"></ol></section>
+    <ul class="tags" id="modalTags"></ul>
+    <div class="modal__links" id="modalLinks"></div>
+  </div>
+</dialog>
+
+<script src="js/script.js"></script>
+</body>
+</html>
